@@ -1,10 +1,10 @@
 {
-  "time": "20261213095454",
-  "url": "https://github.com/lknt/bettergi-scripts-list/archive/refs/heads/main.zip",
+  "time": "20261220233735",
+  "url": "https://github.com/babalae/bettergi-scripts-list/archive/refs/heads/main.zip",
   "file": "repo.json",
   "build": {
     "version": 1,
-    "sourceCommit": "5623554f88e6c88e20c2012a0ca9595e78733611"
+    "sourceCommit": "4843d91b532b1f8f783771a22b90d7d3dcf36e2f"
   },
   "indexes": [
     {
@@ -34791,7 +34791,7 @@
                   "type": "directory",
                   "children": [
                     {
-                      "name": "01-无智的凝冰体-贝洛沃迪港-4个.json",
+                      "name": "01-无智的凝冰体-贝洛沃迪港-3个.json",
                       "type": "file",
                       "version": "1.0",
                       "author": "烤鱼",
@@ -34806,7 +34806,7 @@
                         "敌人与魔物",
                         "战斗"
                       ],
-                      "lastUpdated": "2026-12-12 21:20:32"
+                      "lastUpdated": "2026-12-15 20:23:32"
                     }
                   ]
                 }
@@ -64096,11 +64096,12 @@
                   ],
                   "description": "",
                   "tags": [
-                    "bgi≥0.42.3",
+                    "bgi≥0.52.0",
                     "其他",
-                    "木材伐木点"
+                    "木材伐木点",
+                    "小道具"
                   ],
-                  "lastUpdated": "2026-04-15 19:52:58"
+                  "lastUpdated": "2026-12-18 09:26:05"
                 },
                 {
                   "name": "[璃月] 却砂木x12.json",
@@ -86881,6 +86882,203 @@
                         "澄晶实"
                       ],
                       "lastUpdated": "2026-04-15 19:52:58"
+                    }
+                  ]
+                },
+                {
+                  "name": "纳西妲_定向扫码采集@蜜柑魚",
+                  "type": "directory",
+                  "children": [
+                    {
+                      "name": "01-澄晶实-隆崛坡地下-4个.json",
+                      "type": "file",
+                      "version": "1.0",
+                      "author": "蜜柑魚",
+                      "authors": [
+                        {
+                          "name": "蜜柑魚",
+                          "link": "https://github.com/this-Fish"
+                        }
+                      ],
+                      "description": "",
+                      "tags": [
+                        "bgi≥0.52.0",
+                        "食材与炼金",
+                        "澄晶实"
+                      ],
+                      "lastUpdated": "2026-12-20 17:38:14"
+                    },
+                    {
+                      "name": "02-澄晶实-祖遗庙宇地下一-4个.json",
+                      "type": "file",
+                      "version": "1.0",
+                      "author": "蜜柑魚",
+                      "authors": [
+                        {
+                          "name": "蜜柑魚",
+                          "link": "https://github.com/this-Fish"
+                        }
+                      ],
+                      "description": "",
+                      "tags": [
+                        "bgi≥0.52.0",
+                        "食材与炼金",
+                        "澄晶实"
+                      ],
+                      "lastUpdated": "2026-12-20 17:38:14"
+                    },
+                    {
+                      "name": "03-澄晶实-祖遗庙宇地下二-4个.json",
+                      "type": "file",
+                      "version": "1.0",
+                      "author": "蜜柑魚",
+                      "authors": [
+                        {
+                          "name": "蜜柑魚",
+                          "link": "https://github.com/this-Fish"
+                        }
+                      ],
+                      "description": "",
+                      "tags": [
+                        "bgi≥0.52.0",
+                        "食材与炼金",
+                        "澄晶实",
+                        "有攀爬"
+                      ],
+                      "lastUpdated": "2026-12-20 17:38:14"
+                    },
+                    {
+                      "name": "04-澄晶实-祖遗庙宇地下三-4个.json",
+                      "type": "file",
+                      "version": "1.0",
+                      "author": "蜜柑魚",
+                      "authors": [
+                        {
+                          "name": "蜜柑魚",
+                          "link": "https://github.com/this-Fish"
+                        }
+                      ],
+                      "description": "",
+                      "tags": [
+                        "bgi≥0.52.0",
+                        "食材与炼金",
+                        "澄晶实"
+                      ],
+                      "lastUpdated": "2026-12-20 17:38:14"
+                    },
+                    {
+                      "name": "05-澄晶实-溶水域地下一-2个.json",
+                      "type": "file",
+                      "version": "1.0",
+                      "author": "蜜柑魚",
+                      "authors": [
+                        {
+                          "name": "蜜柑魚",
+                          "link": "https://github.com/this-Fish"
+                        }
+                      ],
+                      "description": "",
+                      "tags": [
+                        "bgi≥0.52.0",
+                        "食材与炼金",
+                        "澄晶实"
+                      ],
+                      "lastUpdated": "2026-12-20 17:38:14"
+                    },
+                    {
+                      "name": "06-澄晶实-溶水域地下二-10个.json",
+                      "type": "file",
+                      "version": "1.0",
+                      "author": "蜜柑魚",
+                      "authors": [
+                        {
+                          "name": "蜜柑魚",
+                          "link": "https://github.com/this-Fish"
+                        }
+                      ],
+                      "description": "",
+                      "tags": [
+                        "bgi≥0.52.0",
+                        "食材与炼金",
+                        "澄晶实"
+                      ],
+                      "lastUpdated": "2026-12-20 17:38:14"
+                    },
+                    {
+                      "name": "07-澄晶实-溶水域地下三-14个.json",
+                      "type": "file",
+                      "version": "1.0",
+                      "author": "蜜柑魚",
+                      "authors": [
+                        {
+                          "name": "蜜柑魚",
+                          "link": "https://github.com/this-Fish"
+                        }
+                      ],
+                      "description": "",
+                      "tags": [
+                        "bgi≥0.52.0",
+                        "食材与炼金",
+                        "澄晶实"
+                      ],
+                      "lastUpdated": "2026-12-20 17:38:14"
+                    },
+                    {
+                      "name": "08-澄晶实-远古圣山-力向逆心西-2个.json",
+                      "type": "file",
+                      "version": "1.0",
+                      "author": "蜜柑魚",
+                      "authors": [
+                        {
+                          "name": "蜜柑魚",
+                          "link": "https://github.com/this-Fish"
+                        }
+                      ],
+                      "description": "",
+                      "tags": [
+                        "bgi≥0.52.0",
+                        "食材与炼金",
+                        "澄晶实"
+                      ],
+                      "lastUpdated": "2026-12-20 17:38:14"
+                    },
+                    {
+                      "name": "09-澄晶实-远古圣山-力向逆心东-4个.json",
+                      "type": "file",
+                      "version": "1.0",
+                      "author": "蜜柑魚",
+                      "authors": [
+                        {
+                          "name": "蜜柑魚",
+                          "link": "https://github.com/this-Fish"
+                        }
+                      ],
+                      "description": "",
+                      "tags": [
+                        "bgi≥0.52.0",
+                        "食材与炼金",
+                        "澄晶实"
+                      ],
+                      "lastUpdated": "2026-12-20 17:38:14"
+                    },
+                    {
+                      "name": "10-澄晶实-远古圣山-分流识海-6个.json",
+                      "type": "file",
+                      "version": "1.0",
+                      "author": "蜜柑魚",
+                      "authors": [
+                        {
+                          "name": "蜜柑魚",
+                          "link": "https://github.com/this-Fish"
+                        }
+                      ],
+                      "description": "",
+                      "tags": [
+                        "bgi≥0.52.0",
+                        "食材与炼金",
+                        "澄晶实"
+                      ],
+                      "lastUpdated": "2026-12-20 17:38:14"
                     }
                   ]
                 },
@@ -112707,6 +112905,22 @@
           "lastUpdated": "2025-08-10 16:36:49"
         },
         {
+          "name": "7.2一条龙攻略助手",
+          "type": "directory",
+          "version": "1.1.0",
+          "author": "黎歌",
+          "authors": [
+            {
+              "name": "黎歌"
+            }
+          ],
+          "description": "7.2一条龙攻略助手~|~按分P驱动的 7.2 一条龙半自动助手：自动传送、寻路/键鼠回放、拾取开箱、战斗与剧情跳过；需要人工判断的解谜、造物、对话选项会暂停并在面板显示图文攻略。当前支持 P02、P03、P04。",
+          "tags": [
+            "bgi≥0.67.0"
+          ],
+          "lastUpdated": "2026-12-14 12:23:02"
+        },
+        {
           "name": "AAA-Artifacts-Bulk-Supply",
           "type": "directory",
           "version": "2.6.6",
@@ -113453,7 +113667,7 @@
         {
           "name": "AutoMonday",
           "type": "directory",
-          "version": "1.4.6",
+          "version": "1.4.7",
           "author": "江紫烟owo",
           "authors": [
             {
@@ -113463,6 +113677,10 @@
             {
               "name": "爱丽丝",
               "link": "https://github.com/itslyh"
+            },
+            {
+              "name": "勺子",
+              "link": "https://github.com/skyflag2022"
             }
           ],
           "description": "全自动周一~|~全自动周常：包含纪行、爱可菲和参变仪等，详情见readme",
@@ -113472,9 +113690,10 @@
             "烹饪",
             "爱可菲",
             "质变仪",
-            "投资券"
+            "投资券",
+            "砺行修远"
           ],
-          "lastUpdated": "2026-09-20 00:54:06"
+          "lastUpdated": "2026-12-14 23:45:49"
         },
         {
           "name": "AutoNewsKiller",
@@ -113545,7 +113764,7 @@
         {
           "name": "AutoPickLitter",
           "type": "directory",
-          "version": "2.2.3",
+          "version": "2.2.4",
           "author": "古又",
           "authors": [
             {
@@ -113559,7 +113778,7 @@
             "收集",
             "成就"
           ],
-          "lastUpdated": "2026-12-05 00:54:08"
+          "lastUpdated": "2026-12-20 17:32:53"
         },
         {
           "name": "AutoPlan",
@@ -113596,6 +113815,23 @@
             "合成树脂"
           ],
           "lastUpdated": "2026-12-12 12:39:46"
+        },
+        {
+          "name": "AutoSereniteaPotAccelerate",
+          "type": "directory",
+          "version": "1.0.0",
+          "author": "蜜柑魚",
+          "authors": [
+            {
+              "name": "蜜柑魚",
+              "link": "https://github.com/this-Fish"
+            }
+          ],
+          "description": "协助好友尘歌壶加速~|~进入指定好友的尘歌壶，找阿圆帮忙加速家具制作，完成后返回自己的世界。",
+          "tags": [
+            "bgi≥0.53.1"
+          ],
+          "lastUpdated": "2026-12-18 11:10:35"
         },
         {
           "name": "AutoStoryLoader",
@@ -114099,7 +114335,7 @@
         {
           "name": "GatheringGadgetSwitcher",
           "type": "directory",
-          "version": "1.0.0",
+          "version": "1.1.0",
           "author": "Kiki",
           "authors": [
             {
@@ -114107,16 +114343,17 @@
               "link": "https://github.com/taozhe6"
             }
           ],
-          "description": "采集小道具切换~|~从背包自动装备化种匣或王树瑞佑，便于在采种路线与伐木脚本之间编排。",
+          "description": "采集小道具切换~|~从背包小道具页自动查找并装备指定小道具（已内置化种匣、王树瑞佑、叁零式·便携营养袋），便于在配置组不同任务之间自动交接。",
           "tags": [
             "bgi≥0.64.0",
             "小道具",
             "化种匣",
             "王树瑞佑",
+            "便携营养袋",
             "采集",
             "伐木"
           ],
-          "lastUpdated": "2026-09-01 08:32:00"
+          "lastUpdated": "2026-12-18 13:37:00"
         },
         {
           "name": "HolyRelicsUp",
@@ -114228,7 +114465,7 @@
         {
           "name": "MiliastraExperiencePlayback",
           "type": "directory",
-          "version": "1.0.0",
+          "version": "1.0.1",
           "author": "breadgrocery",
           "authors": [
             {
@@ -114245,7 +114482,7 @@
             "bgi≥0.67.0",
             "千星奇域"
           ],
-          "lastUpdated": "2026-12-04 07:19:47"
+          "lastUpdated": "2026-12-18 09:25:20"
         },
         {
           "name": "MinFriendshipJoinParty",
@@ -115114,7 +115351,7 @@
         {
           "name": "批量讨伐角色养成材料BOSS",
           "type": "directory",
-          "version": "0.8.4",
+          "version": "0.8.5",
           "author": "DarkFlameMaster",
           "authors": [
             {
@@ -115126,7 +115363,7 @@
           "tags": [
             "bgi≥0.60.2"
           ],
-          "lastUpdated": "2026-11-25 10:24:25"
+          "lastUpdated": "2026-12-19 16:48:26"
         },
         {
           "name": "提瓦特记事本",
@@ -115605,7 +115842,7 @@
         {
           "name": "万能战斗策略（萌新推荐）.txt",
           "type": "file",
-          "version": "v3.8",
+          "version": "v3.9",
           "author": "火山",
           "authors": [
             {
@@ -115626,6 +115863,7 @@
             "玛薇卡",
             "哥伦比娅",
             "莉奈娅",
+            "达妮卡",
             "瓦列里",
             "蓝砚",
             "沃雅妮莎",
@@ -115638,6 +115876,7 @@
             "七七",
             "八重神子",
             "米提亚",
+            "安娜丝塔夏",
             "那维莱特",
             "纳西妲",
             "艾梅莉埃",
@@ -115672,7 +115911,7 @@
             "桑多涅",
             "薇斯纳"
           ],
-          "lastUpdated": "2026-11-29 14:59:09"
+          "lastUpdated": "2026-12-19 16:48:45"
         },
         {
           "name": "丝芙爱鹤-副本.txt",
@@ -116071,6 +116310,24 @@
             "枫原万叶"
           ],
           "lastUpdated": "2026-02-04 07:33:12"
+        },
+        {
+          "name": "达妮卡奥黛塔阿罗夏桑多涅.json",
+          "type": "file",
+          "version": "20261220173648",
+          "authors": [
+            {
+              "name": "tianshan233（JSON 版整理）"
+            }
+          ],
+          "description": "",
+          "tags": [
+            "达妮卡",
+            "奥黛塔",
+            "阿罗夏",
+            "桑多涅"
+          ],
+          "lastUpdated": "2026-12-20 17:36:48"
         },
         {
           "name": "那维莱特-盗宝团好感.txt",
